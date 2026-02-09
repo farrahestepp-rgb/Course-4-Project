@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Classic Pancakes",
+    "description": "Fluffy pancakes perfect for breakfast.",
+    "ingredients": ["flour","milk","egg","baking powder","salt","sugar"],
+    "steps": ["Mix dry ingredients","Whisk wet ingredients","Cook on griddle"],
+    "time": "20 mins",
+    "image": "https://images.unsplash.com/photo-1551022378-1c2f5d7a6d7c?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "2",
+    "title": "Spaghetti Bolognese",
+    "description": "Hearty meat sauce with spaghetti.",
+    "ingredients": ["spaghetti","ground beef","tomato","onion","garlic"],
+    "steps": ["Cook pasta","Prepare sauce","Combine and serve"],
+    "time": "40 mins",
+    "image": "https://images.unsplash.com/photo-1603133872871-8a3d9f3d2b66?q=80&w=1200&auto=format&fit=crop"
+  }
+]
